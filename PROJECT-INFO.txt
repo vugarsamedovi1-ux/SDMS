@@ -1,0 +1,208 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                                                                          ║
+║                 🔐 SDMS - SMART DOOR MANAGEMENT SYSTEM                   ║
+║                      Profesyonel Web Sitesi Paketi                       ║
+║                                                                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+📦 PAKET İÇERİĞİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ index.html       - Ana web sayfası (modern, responsive tasarım)
+✅ style.css        - Profesyonel CSS stilleri (28 KB)
+✅ script.js        - İnteraktif JavaScript özellikleri
+✅ images/          - 16 yüksek çözünürlüklü proje görseli (7.4 MB)
+✅ README.md        - Detaylı proje dökümantasyonu
+✅ DEPLOYMENT.md    - GitHub Pages yayınlama rehberi
+✅ QUICKSTART.md    - Hızlı başlangıç kılavuzu
+✅ LICENSE          - MIT Lisansı
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌟 ÖZELLİKLER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 TAM RESPONSIVE         Mobil, tablet, desktop uyumlu
+🎨 MODERN TASARIM         Gradient renkleri, animasyonlar, hover efektleri
+🧭 AKILLI MENÜ           Smooth scroll navigasyon, aktif bölüm takibi
+📊 DİYAGRAM GALERİSİ     6 farklı teknik diyagram (tab sistemi)
+🔧 BİLEŞEN VİTRİNİ      8 donanım bileşeni + teknik özellikler
+💰 BÜTÇE TABLOSU         Detaylı maliyet analizi
+👥 TAKIM TANITIMI        Öğrenciler ve danışmanlar
+🔗 GitHub ENTEGRASYONU   Direkt repository bağlantısı
+⚡ HIZLI YÜKLEME         Optimize edilmiş görseller ve kod
+🔍 SEO OPTİMİZE          Meta tags, semantic HTML
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 HIZLI YAYINLAMA (3 ADIM)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣  GitHub'da yeni repository oluşturun
+    → github.com/new
+    → Repository adı: SDMS-Smart-Door-Management-System
+    → Public seçin
+
+2️⃣  Tüm dosyaları yükleyin
+    → "uploading an existing file" linkine tıklayın
+    → sdms-website klasöründeki tüm dosyaları sürükleyin
+    → Commit changes
+
+3️⃣  GitHub Pages'i aktifleştirin
+    → Settings > Pages
+    → Source: main branch, / (root)
+    → Save
+
+✨ Siteniz yayında!
+   https://KULLANICI_ADINIZ.github.io/SDMS-Smart-Door-Management-System/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 WEB SİTESİ SAYFALARI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏠 ANA SAYFA (#home)
+   • Hero bölümü - Proje başlığı ve öne çıkan özellikler
+   • İstatistik kartları - ESP32, Wi-Fi, Blynk, 24/7
+
+📖 HAKKINDA (#about)
+   • Proje amacı ve hedefler
+   • Mevcut problemler
+   • SDMS çözümü
+   • Üniversite logosu ve bilgiler
+
+⭐ ÖZELLİKLER (#features)
+   • 6 ana özellik kartı (ikon, başlık, açıklama)
+   • Gerçek zamanlı izleme
+   • Mobil kontrol
+   • Güvenlik uyarıları
+
+🏗️ MİMARİ (#architecture)
+   • 5 katmanlı sistem mimarisi
+   • Kullanıcı arayüzü
+   • Kontrol çekirdeği
+   • Yürütme mekanizmaları
+
+📊 DİYAGRAMLAR (#diagrams)
+   • Tab bazlı görüntüleyici
+   • 6 farklı teknik diyagram
+   • Yüksek çözünürlüklü görseller
+
+🔧 BİLEŞENLER (#components)
+   • 8 donanım bileşeni kartı
+   • Teknik özellikler
+   • Fiyat bilgileri
+   • Detaylı bütçe tablosu
+
+👥 EKİP (#team)
+   • Öğrenci profilleri
+   • Danışman bilgileri
+   • Üniversite tanıtımı
+
+🔗 GitHub (#github)
+   • Repository linki
+   • Açık kaynak bilgisi
+   • Proje istatistikleri
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💻 TEKNİK DETAYLAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HTML5                Semantic tags, accessibility
+CSS3                 Custom properties, flexbox, grid, animations
+JavaScript ES6+      Smooth scroll, lazy loading, intersection observer
+Google Fonts         Inter font family
+Responsive Design    Mobile-first approach
+Cross-Browser        Chrome, Firefox, Safari, Edge uyumlu
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 DOSYA YAPISI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+sdms-website/
+├── index.html              ← Ana sayfa (25 KB)
+├── style.css               ← Stiller (28 KB)
+├── script.js               ← JavaScript (8 KB)
+├── images/                 ← Görseller (7.4 MB)
+│   ├── sdms_image_1.jpeg   → Logo
+│   ├── sdms_image_2.png    → 3D Tasarım
+│   ├── sdms_image_3.png    → Cihaz Diyagramı
+│   ├── sdms_image_4.png    → Elektrik Diyagramı
+│   ├── sdms_image_5.png    → Devre Şeması
+│   ├── sdms_image_6.png    → PCB Diyagram
+│   ├── sdms_image_7.png    → Fonksiyonel Diyagram
+│   ├── sdms_image_8.png    → ESP32
+│   ├── sdms_image_9.png    → Servo Motor
+│   ├── sdms_image_10.png   → Reed Sensör
+│   ├── sdms_image_11.png   → LED
+│   ├── sdms_image_12.png   → Buzzer
+│   ├── sdms_image_13.png   → Button
+│   ├── sdms_image_14.png   → Rezistör
+│   ├── sdms_image_15.png   → Jumper Kablolar
+│   └── sdms_image_16.png   → Üniversite Logosu
+├── README.md               ← Proje dökümantasyonu
+├── DEPLOYMENT.md           ← Yayınlama rehberi
+├── QUICKSTART.md           ← Hızlı başlangıç
+└── LICENSE                 ← MIT Lisansı
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 RENK PALETİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Primary      #6366f1    Mavi-Mor (Ana renk)
+Secondary    #14b8a6    Turkuaz (İkincil renk)
+Accent       #f59e0b    Turuncu (Vurgu)
+Dark         #0f172a    Koyu Lacivert (Arka plan)
+Success      #10b981    Yeşil (Başarı)
+Danger       #ef4444    Kırmızı (Uyarı)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 DESTEK VE KAYNAKLAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 README.md           Detaylı proje bilgileri
+🚀 DEPLOYMENT.md       GitHub Pages yayınlama rehberi
+⚡ QUICKSTART.md       Hızlı başlangıç kılavuzu
+🔗 GitHub Repo         github.com/vugarsamedovi1-ux/SDMS-Smart-Door-Management-System
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👨‍💻 PROJE EKİBİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Öğrenciler:
+  • Vugar Samadovi      Donanım & Sistem Entegrasyonu
+  • Eljun Hasiyev       Yazılım & Uygulama Geliştirme
+
+Danışmanlar:
+  • Davit Chkhaidze     Proje Danışmanı
+  • Giorgi Modebadze    Proje Danışmanı
+
+Üniversite:
+  İlyas Devlet Üniversitesi
+  İşletme, Teknoloji ve Eğitim Fakültesi
+  Teknoloji Okulu - Bilgisayar Mühendisliği
+  Tiflis, Gürcistan | 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📜 LİSANS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MIT License - Açık kaynak, özgürce kullanılabilir
+© 2026 Vugar Samadovi & Eljun Hasiyev
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 BAŞARILAR!
+
+Web siteniz profesyonel, modern ve yayına hazır!
+Dosyaları GitHub'a yükleyin ve dünyayla paylaşın!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Made with ❤️ in Tbilisi, Georgia
